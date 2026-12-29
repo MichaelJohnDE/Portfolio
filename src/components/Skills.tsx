@@ -9,7 +9,7 @@ const Skills = ({ data }) => {
   return (
     <section className="py-section-padding-mobile md:py-section-padding-desktop bg-surface-container-low px-[5%] md:px-[6%] lg:px-[8%]" id="skills">
       <div className="w-full mx-auto">
-        <motion.div 
+        <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
@@ -19,12 +19,12 @@ const Skills = ({ data }) => {
           <span className="font-label-caps text-label-caps text-primary tracking-widest uppercase mb-4 block">
             What I Use
           </span>
-          <h2 className="font-headline-lg text-headline-lg text-on-surface">Tech Stack</h2>
+          <h2 className="font-headline-lg text-headline-lg text-on-surface">Tools & Tech Stack</h2>
         </motion.div>
-        
+
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
           {(data || []).map((category, index) => (
-            <motion.div 
+            <motion.div
               key={index}
               initial={{ opacity: 0, scale: 0.9, y: 20 }}
               whileInView={{ opacity: 1, scale: 1, y: 0 }}

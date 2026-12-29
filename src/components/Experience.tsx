@@ -18,8 +18,8 @@ const Experience = ({ data }) => {
           className="md:col-span-4"
         >
           <span className="font-label-caps text-label-caps text-primary tracking-widest uppercase mb-4 block">Trajectory</span>
-          <h2 className="font-headline-lg text-headline-lg text-on-surface mb-8">Development Experience</h2>
-          <p className="text-on-surface-variant font-body-md">A summary of my practical web development experience, ranging from academic projects to professional internships.</p>
+          <h2 className="font-headline-lg text-headline-lg text-on-surface mb-8">Technical Experience</h2>
+          <p className="text-on-surface-variant font-body-md">My hands-on experience across IT, software development, and AI tools—building practical solutions for teams, organizations, and clients.</p>
         </motion.div>
         
         <div className="md:col-span-8 space-y-12">
